@@ -9,4 +9,4 @@ STEPS:
 -6.Master sends stop bit 0 with respect to  clock
 
 
-<img width="846" height="475" alt="image" src="https://github.com/user-attachments/assets/a238cd9a-6e35-49c2-8c51-e004519647f1" />
+<img width="700" height="355" alt="image" src="https://github.com/user-attachments/assets/a238cd9a-6e35-49c2-8c51-e004519647f1" />
