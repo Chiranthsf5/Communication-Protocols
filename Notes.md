@@ -52,9 +52,12 @@ CLOCK STRECHING:
 
 if master is seding data at high frequency and and slave is not ready to respond than slave will pull down the clk to zero so there will no data corruption,using this also baud rate can be set.
 
-ADVANTAGES :                                                               DISADVANTAGES:
--only 2 wire                                                          -slower than SPI        
--multiple master multiple slave                                       -only 8 bit DATA transfer
--ACK/NACK conformation that each fame is tranferred succesfuly.       -More complicated hardware internal layout
+ADVANTAGES :                                                         
+-only 2 wire                                                          
+-multiple master multiple slave                                       
+-ACK/NACK conformation that each fame is tranferred succesfuly.     
 
-
+DISADVANTAGES:
+-slower than SPI
+-only 8 bit DATA transfer
+-More complicated hardware internal layout
