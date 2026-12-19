@@ -10,3 +10,14 @@ STEPS:
 
 
 <img width="700" height="355" alt="image" src="https://github.com/user-attachments/assets/a238cd9a-6e35-49c2-8c51-e004519647f1" />
+
+HOW PRACTICALLY HAPPENS :
+
+WRITE;
+
+<img width="700" height="355" alt="image" src="https://github.com/user-attachments/assets/382edf75-c4ec-44d5-9a3a-209101db2fec" />
+
+READ:
+
+<img width="857" height="464" alt="image" src="https://github.com/user-attachments/assets/59948cd2-ba5b-4773-a37a-db8631b37a4e" />
+
